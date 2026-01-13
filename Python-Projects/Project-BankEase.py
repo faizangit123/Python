@@ -1,7 +1,6 @@
 import datetime
 import json
 
-
 accounts={}
 
 class BankAccount:

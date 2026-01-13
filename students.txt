@@ -1,1 +1,0 @@
-{"sdfkf": {"Name": "sdfkf", "age": 23, "marks": [122, 12, 34], "average": 56.0}}

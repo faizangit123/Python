@@ -31,7 +31,6 @@ def addstudent():
     student_db[name] = s.dictionary()
     print("student added successfully")
 
-# keep the real insertDb implementation (writes to file)
 def insertDb():
     try:
         with open("students.txt", "w") as file:
@@ -40,7 +39,6 @@ def insertDb():
     except Exception as e:
         print("Error while dumping data:", e)
 
-# keep the real loadFromDB implementation (reads from file)
 def loadFromDB():
     try:
         with open("students.txt", "r") as file:
